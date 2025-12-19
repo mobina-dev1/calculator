@@ -31,5 +31,3 @@ After an Error appears, you must press C (Clear) before continuing.
 Make sure all parentheses are properly closed before pressing =.
 Trigonometric functions use radians, not degrees.
 Some operations (like power, sqrt, sin, cos) insert multiple characters at once.
-
-Feel free to improve it or use this project.
