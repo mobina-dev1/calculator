@@ -234,6 +234,8 @@ def backspace_entry():
     if display != "":
         if display.endswith("^(") or display.endswith("√("):
             Entry.delete(len(display)-2, "end")
+        elif display.endswith("sin(") or display.endswith("cos("):
+            Entry.delete(len(display)-4, "end")
         else:
             Entry.delete(len(display)-1, "end")
     Entry.configure(state="readonly")
